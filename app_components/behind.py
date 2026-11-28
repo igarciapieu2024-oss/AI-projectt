@@ -16,8 +16,8 @@ from src.schemas import AnswerResult
 
 # Plain-language names for the router categories, so the panel is readable in the demo.
 ROUTE_NAMES = {
-    "course_admin": ("Course admin", "searched the syllabi"),
-    "course_content": ("Course content", "searched the slides"),
+    "course_admin": ("Course admin", "hybrid search"),
+    "course_content": ("Course content", "hybrid search"),
     "cross_course": ("Across courses", "used the course table"),
     "out_of_scope": ("Out of scope", "refused without searching"),
     "none": ("No retrieval", "the LLM alone"),
